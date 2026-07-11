@@ -1,0 +1,6 @@
+{
+  "targets": {
+    "hello-webapp": "http://localhost:5173"
+  },
+  "primary": "hello-webapp"
+}

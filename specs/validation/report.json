@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "issue": 2,
+  "commit": "ddf2bb2e38a5103b02e666fb3474badb09e8f5e8",
+  "generatedAt": "2026-07-11T15:22:32.766Z",
+  "playwrightVersion": "1.61.1",
+  "totals": {
+    "e2e": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "notRun": 0
+    },
+    "manual": 0,
+    "scenario": 0
+  },
+  "criteria": [
+    {
+      "id": "AC-001-a",
+      "requirementId": "REQ-001",
+      "must": "Navigating to the application's root URL loads a page without error",
+      "method": "e2e",
+      "status": "pass",
+      "spec": "tests/e2e/specs/AC-001-a.spec.ts",
+      "healed": false,
+      "healAttempts": 0,
+      "flaky": false,
+      "durationMs": 443,
+      "failure": null
+    },
+    {
+      "id": "AC-001-b",
+      "requirementId": "REQ-001",
+      "must": "The loaded page displays the exact text \"Hello, World!\"",
+      "method": "e2e",
+      "status": "pass",
+      "spec": "tests/e2e/specs/AC-001-b.spec.ts",
+      "healed": false,
+      "healAttempts": 0,
+      "flaky": false,
+      "durationMs": 204,
+      "failure": null
+    },
+    {
+      "id": "AC-002-a",
+      "requirementId": "REQ-002",
+      "must": "The root URL is accessible without any sign-in or credential prompt",
+      "method": "e2e",
+      "status": "pass",
+      "spec": "tests/e2e/specs/AC-002-a.spec.ts",
+      "healed": false,
+      "healAttempts": 0,
+      "flaky": false,
+      "durationMs": 231,
+      "failure": null
+    }
+  ],
+  "warnings": [
+    "AC-001-a: raw locator() usage in tests/e2e/specs/AC-001-a.spec.ts — prefer getByRole/getByLabel/getByPlaceholder",
+    "AC-002-a: raw locator() usage in tests/e2e/specs/AC-002-a.spec.ts — prefer getByRole/getByLabel/getByPlaceholder"
+  ]
+}
