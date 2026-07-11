@@ -1,7 +1,7 @@
 ---
 
-## skillsApplied: \["high-level-architecture", "react-webapp", "excalidraw-wireframes"\]
-
+## skillsApplied: ["high-level-architecture", "react-webapp", "excalidraw-wireframes"]
+---
 # Design
 
 ## 1. Overview
