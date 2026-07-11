@@ -42,5 +42,12 @@ export default defineConfig({
   use: {
     baseURL: primaryTarget(),
     trace: "retain-on-failure",
+    // Resolve the .localhost hostname to the cluster-internal IP so
+    // Chromium reaches the ingress in the k3d-based runner environment.
+    launchOptions: {
+      args: [
+        "--host-resolver-rules=MAP http-bare-min-hell-development-default-38f886ed.openchoreoapis.localhost 10.43.246.32",
+      ],
+    },
   },
 });
