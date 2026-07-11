@@ -1,0 +1,12 @@
+{
+  "name": "hello-webapp",
+  "type": "web-application",
+  "version": "0.1.0",
+  "language": "TypeScript",
+  "buildpack": "docker",
+  "appPath": "hello-webapp",
+  "entrypoint": "deployment/web-application",
+  "exposure": "internet",
+  "dependencies": [],
+  "description": "A static React (Vite + TS) single-page app that displays \"Hello, World!\" to any visitor. It has no backend, no persistence, no authentication, and no dependencies on any other component or external system. Served on port 9090 via nginx:alpine per the platform's web-app runtime, with the built bundle being identical across all environments."
+}
