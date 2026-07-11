@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "issue": 2,
-  "commit": "ddf2bb2e38a5103b02e666fb3474badb09e8f5e8",
-  "generatedAt": "2026-07-11T15:22:32.766Z",
+  "commit": "a3103c31615b5c5d52d20ae648bffa7a468fdf2f",
+  "generatedAt": "2026-07-11T17:52:05.072Z",
   "playwrightVersion": "1.61.1",
   "totals": {
     "e2e": {
@@ -25,7 +25,7 @@
       "healed": false,
       "healAttempts": 0,
       "flaky": false,
-      "durationMs": 443,
+      "durationMs": 496,
       "failure": null
     },
     {
@@ -38,7 +38,7 @@
       "healed": false,
       "healAttempts": 0,
       "flaky": false,
-      "durationMs": 204,
+      "durationMs": 120,
       "failure": null
     },
     {
@@ -51,7 +51,7 @@
       "healed": false,
       "healAttempts": 0,
       "flaky": false,
-      "durationMs": 231,
+      "durationMs": 105,
       "failure": null
     }
   ],

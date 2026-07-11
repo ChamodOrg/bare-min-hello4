@@ -1,6 +1,6 @@
 {
   "targets": {
-    "hello-webapp": "http://localhost:5173"
+    "hello-webapp": "http://http-bare-min-hell-development-default-38f886ed.openchoreoapis.localhost:19080"
   },
   "primary": "hello-webapp"
 }
