@@ -4,13 +4,6 @@ Generated: 2026-07-11
 
 ## AC-001-a — Navigating to the application's root URL loads a page without error
 
-| Field | Value |
-|---|---|
-| ID | AC-001-a |
-| Must | Navigating to the application's root URL loads a page without error |
-| Target | hello-webapp (http://localhost:5173) |
-| Method | e2e |
-
 ### Steps
 
 1. Navigate to the primary target URL (`/`).
@@ -27,13 +20,6 @@ Page loads successfully (HTTP 200, title present, no error heading).
 
 ## AC-001-b — The loaded page displays the exact text "Hello, World!"
 
-| Field | Value |
-|---|---|
-| ID | AC-001-b |
-| Must | The loaded page displays the exact text "Hello, World!" |
-| Target | hello-webapp (http://localhost:5173) |
-| Method | e2e |
-
 ### Steps
 
 1. Navigate to the primary target URL (`/`).
@@ -47,13 +33,6 @@ An element with the visible text "Hello, World!" exists on the page.
 ---
 
 ## AC-002-a — The root URL is accessible without any sign-in or credential prompt
-
-| Field | Value |
-|---|---|
-| ID | AC-002-a |
-| Must | The root URL is accessible without any sign-in or credential prompt |
-| Target | hello-webapp (http://localhost:5173) |
-| Method | e2e |
 
 ### Steps
 
