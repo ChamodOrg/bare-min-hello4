@@ -4,15 +4,30 @@
       "id": "REQ-001",
       "statement": "The application must display a page showing \"Hello, World!\" when a user navigates to its URL.",
       "criteria": [
-        { "id": "AC-001-a", "must": "Navigating to the application's root URL loads a page without error", "method": "e2e", "covered": false },
-        { "id": "AC-001-b", "must": "The loaded page displays the exact text \"Hello, World!\"", "method": "e2e", "covered": false }
+        {
+          "id": "AC-001-a",
+          "must": "Navigating to the application's root URL loads a page without error",
+          "method": "e2e",
+          "covered": true
+        },
+        {
+          "id": "AC-001-b",
+          "must": "The loaded page displays the exact text \"Hello, World!\"",
+          "method": "e2e",
+          "covered": true
+        }
       ]
     },
     {
       "id": "REQ-002",
       "statement": "The application excludes authentication, persistence, multiple pages, and any other functionality.",
       "criteria": [
-        { "id": "AC-002-a", "must": "The root URL is accessible without any sign-in or credential prompt", "method": "e2e", "covered": false }
+        {
+          "id": "AC-002-a",
+          "must": "The root URL is accessible without any sign-in or credential prompt",
+          "method": "e2e",
+          "covered": true
+        }
       ]
     }
   ]
