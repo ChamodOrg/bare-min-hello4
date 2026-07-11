@@ -47,3 +47,4 @@ other component or external system.
 1. A visitor navigates to the application's root URL.
 2. The browser loads the static SPA bundle from `hello-webapp`.
 3. The page renders "Hello, World!" with no further requests or state.
+
